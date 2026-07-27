@@ -89,7 +89,7 @@ function ForgotPassword() {
               gap: 1.5,
             }}
           >
-            <Typography variant="h4" fontWeight="bold">PowerBites</Typography>
+            <Typography variant="h4" fontWeight="bold">NourishKart</Typography>
             <Typography variant="h6" sx={{ opacity: 0.9, textAlign: 'center' }}>
               Don't worry, we've got you covered!
             </Typography>

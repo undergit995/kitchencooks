@@ -34,7 +34,7 @@ function VerifyOtp() {
     try {
       const response = await api.post("/auth/verifyOtp", { otp });
       
-      localStorage.setItem("powerbites_auth_handshake_token", response.data.token);
+      localStorage.setItem("NourishKart_auth_handshake_token", response.data.token);
       
       setOtp("");
       setSnackbar({ open: true, message: "Security pass authenticated! Loading registration workspace...", severity: "success" });

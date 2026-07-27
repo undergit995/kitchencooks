@@ -24,7 +24,7 @@ function Register() {
   });
 
   useEffect(() => {
-    const securityToken = localStorage.getItem("powerbites_auth_handshake_token");
+    const securityToken = localStorage.getItem("NourishKartt_auth_handshake_token");
     console.log("securityToken :",securityToken)
     if (!securityToken) {
       setSnackbar({ open: true, message: "Session tracing timeline invalid. Re-routing to entry.", severity: "error" });
@@ -83,18 +83,18 @@ function Register() {
 
       let res = await api.post("/auth/register", registrationPayload, {
         headers: {
-          Authorization: `Bearer ${localStorage.getItem("powerbites_auth_handshake_token")}`,
+          Authorization: `Bearer ${localStorage.getItem("NourishKart_auth_handshake_token")}`,
         },
       });
-      console.log("register :",res)
       showToast("Account created successfully!", "success");
       
       // Complete cleanup of temporary storage keys
-      localStorage.removeItem("powerbites_auth_handshake_token");
+      localStorage.removeItem("NourishKart_auth_handshake_token");
 
       setFormData({ name: "", password: "", confirmPassword: "", phone: "" });
       setTimeout(() => navigate("/login"), 1500);
-    } catch (err) {
+    }
+    catch (err) {
       console.error(err);
       showToast(err.response?.data?.message || "Account creation failed.", "error");
     } finally {
@@ -117,7 +117,7 @@ function Register() {
       <MainAuthCard 
         leftContent={
           <Stack sx={{ maxWidth: 350, width: "100%", textAlign: "center", color: "#fff", px: 2 }} spacing={2}>
-            <Typography variant="h3" fontWeight={800}>PowerBites</Typography>
+            <Typography variant="h3" fontWeight={800}>NourishKartt</Typography>
             <Typography variant="h5" sx={{ fontWeight: 600, color: '#4ade80' }}>
               Finalize Your Profile
             </Typography>

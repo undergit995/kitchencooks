@@ -60,7 +60,7 @@ function EmailVerify() {
       <MainAuthCard 
         leftContent={
           <Stack sx={{ maxWidth: 360, width: "100%", textAlign: "center", color: "#fff", px: 2 }} spacing={2}>
-            <Typography variant="h3" fontWeight={800} letterSpacing={-0.5}>PowerBites</Typography>
+            <Typography variant="h3" fontWeight={800} letterSpacing={-0.5}>NourishKart</Typography>
             <Typography variant="h5" sx={{ fontWeight: 600, color: '#facc15' }}>
               Let's Secure Your Account
             </Typography>

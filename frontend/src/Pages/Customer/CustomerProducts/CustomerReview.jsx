@@ -59,14 +59,14 @@ import Grid from '@mui/material/Grid'; // Using MUI's latest responsive Grid
 
 function CustomerReview(props) {
   const {id}= props;
-  // Customized default mock data for PowerBites (Nutritious Food Brand)
+  // Customized default mock data for NourishKart (Nutritious Food Brand)
   const [reviews, setReview] = useState([
     { 
       name: 'Sarah Jenkins', 
       url: "https://images.unsplash.com/photo-1494790108377-be9c29b29330", 
       date: '12/05/2026', 
       rating: 5.0, 
-      comment: 'PowerBites are a total game-changer for my busy mornings! They taste amazing, fill me up completely, and give me sustained energy without the sugar crash.' 
+      comment: 'NourishKart are a total game-changer for my busy mornings! They taste amazing, fill me up completely, and give me sustained energy without the sugar crash.' 
     },
     { 
       name: 'Marcus Chen', 
@@ -113,7 +113,7 @@ function CustomerReview(props) {
   return (
     <Box sx={{ p: { xs: 2 }, maxWidth: '1200px', mt: 3 }}>
       
-      {/* Header Section themed for PowerBites */}
+      {/* Header Section themed for NourishKart */}
       {/* <Box sx={{ textAlign: 'center', mb: { xs: 4, md: 6 } }}>
         <Typography 
           variant="h3" 
@@ -126,7 +126,7 @@ function CustomerReview(props) {
             letterSpacing: '-0.5px'
           }}
         >
-          Loved by PowerBites Lovers
+          Loved by NourishKart Lovers
         </Typography>
         <Typography 
           variant="h6" 

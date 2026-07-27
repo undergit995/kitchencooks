@@ -124,7 +124,7 @@ function Login() {
                color: 'white'
             }}
           >
-            <Typography variant="h4" fontWeight="bold">PowerBites</Typography>
+            <Typography variant="h4" fontWeight="bold">NourishKart</Typography>
             <Typography variant="h6">Welcome Back!</Typography>
           </Box>
         } 

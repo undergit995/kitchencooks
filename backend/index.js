@@ -53,7 +53,8 @@ const { Server } = require("socket.io");
 // app.post("/upload",)
 const app = express()
 app.use(cors({
-    // Allow requests from your new Vercel frontend
+    
+    
     // origin: 'https://nourish-kart.vercel.app/', 
     // credentials: true // Allow cookies to be sent
 }));

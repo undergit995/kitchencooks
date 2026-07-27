@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 const api = axios.create({
-    baseURL: 'http://localhost:4500'
+    baseURL: `${import.meta.env.VITE_API_BASE_URL}`
 })
 
 api.interceptors.request.use(
@@ -39,7 +39,7 @@ api.interceptors.response.use(
                 }
 
                 // Make a request to your refresh token endpoint
-                const { data } = await axios.post('http://localhost:4500/auth/refresh-token', 
+                const { data } = await axios.post(`${import.meta.env.VITE_API_BASE_URL}/auth/refresh-token`,
                     {refreshToken: refreshToken},
                     { withCredentials: true }
                 );
@@ -54,7 +54,6 @@ api.interceptors.response.use(
                 return api(originalRequest);
             } catch (refreshError) {
                 console.error("Refresh token failed:", refreshError);
-                // Handle refresh token failure (e.g., logout user)
                 localStorage.removeItem('token');
                 localStorage.removeItem('refreshToken');
                 // window.location.href = '/login';

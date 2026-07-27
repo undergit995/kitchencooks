@@ -99,8 +99,8 @@ function ForgotVerifyOtp() {
                color: 'white'
             }}
           >
-            <Typography variant="h4" fontWeight="bold">PowerBites</Typography>
-            <Typography variant="h6">Welcome to PowerBites</Typography>
+            <Typography variant="h4" fontWeight="bold">NourishKart</Typography>
+            <Typography variant="h6">Welcome to NourishKart</Typography>
           </Box>
         }
         rightContent={
